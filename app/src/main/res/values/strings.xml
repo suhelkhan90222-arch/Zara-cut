@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">ZaraCut AI</string>
+    <string name="cd_open_navigation">Open studio navigation</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_hero_banner">ZaraCut AI studio waveform artwork</string>
+    <string name="cd_new_project">Create new video project</string>
+    <string name="cd_search_projects">Search projects</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_project_actions">Project actions</string>
+    <string name="action_new_project">New Project</string>
+    <string name="action_import_json">Import Project JSON</string>
+    <string name="action_view_all_projects">All Projects</string>
+    <string name="empty_projects_title">Your studio timeline is clear</string>
+    <string name="empty_projects_desc">Create a new non-destructive project or import an existing .zaracut.json manifest to begin.</string>
+</resources>

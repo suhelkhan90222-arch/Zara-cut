@@ -1,0 +1,6 @@
+{
+  "name": "ZaraCut AI",
+  "description": "Professional multi-track mobile video editor and AI creative studio for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
